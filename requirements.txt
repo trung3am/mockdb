@@ -1,0 +1,4 @@
+pymysql
+fastapi
+uvicorn
+python-dotenv

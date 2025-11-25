@@ -1,0 +1,2 @@
+docker pull mysql:8.0.44-debian
+docker run --name mysqlx -e MYSQL_ROOT_PASSWORD=abc123 -p 3306:3306 -d mysql:8.0.44-debian
